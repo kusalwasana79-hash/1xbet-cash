@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>1xBet Cash Agent</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#0b1c3d;
+    color:white;
+}
+
+header{
+    background:#002b7a;
+    padding:20px;
+    text-align:center;
+}
+
+header h1{
+    margin:0;
+}
+
+.container{
+    padding:40px 20px;
+    max-width:900px;
+    margin:auto;
+}
+
+.card{
+    background:#132b5e;
+    padding:25px;
+    border-radius:10px;
+    margin-bottom:20px;
+}
+
+button{
+    background:#00c853;
+    border:none;
+    padding:15px 25px;
+    color:white;
+    font-size:16px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#00a844;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#002b7a;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+<h1>1xBet Cash Agent Service</h1>
+<p>Fast Deposit & Withdrawal</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>Deposit Money</h2>
+<p>Send money to our agent and we will instantly add balance to your 1xBet account.</p>
+</div>
+
+<div class="card">
+<h2>Withdraw Money</h2>
+<p>Withdraw your winnings easily through our local cash agent service.</p>
+</div>
+
+<div class="card">
+<h2>Contact Agent</h2>
+<p>Click below to contact our support.</p>
+
+<a href="https://wa.me/947XXXXXXXX">
+<button>Contact on WhatsApp</button>
+</a>
+
+</div>
+
+<div class="card">
+<h2>Working Hours</h2>
+<p>Available 24/7 for deposits and withdrawals.</p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 1xBet Cash Agent Service</p>
+</footer>
+
+</body>
+</html>
